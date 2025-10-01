@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>موسوعة الفنون القتالية</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+<h1>موسوعة الفنون القتالية</h1>
+</header>
+
+<main class="container">
+<h2>الرياضات</h2>
+<div class="card-container">
+  <div class="card" onclick="toggleInfo(this)">
+    <span class="title">الجوجيتسو</span>
+    <div class="info">
+      الجوجيتسو فن قتالي ياباني يركز على السيطرة على الخصم على الأرض.<br>
+      يعتمد على القبضات والإسقاطات لتثبيت الخصم.<br>
+      يساعد على بناء القوة والمرونة والتوازن.<br>
+      يعزز الانضباط العقلي وروح المنافسة.<br>
+      يعتبر أساساً للعديد من فنون القتال الحديثة.
+    </div>
+  </div>
+
+  <div class="card" onclick="toggleInfo(this)">
+    <span class="title">المواي تاي</span>
+    <div class="info">
+      المواي تاي فن قتالي تايلاندي يعتمد على الركلات والمرفقين والركب.<br>
+      يشتهر بالقوة البدنية العالية واللياقة.<br>
+      يعتبر من أقوى الفنون القتالية في الضربات الواقعية.<br>
+      يساعد على تحسين السرعة والتنسيق بين الجسم والعقل.<br>
+      يمارس عالمياً كمنافسة رياضية وفن قتالي.
+    </div>
+  </div>
+
+  <div class="card" onclick="toggleInfo(this)">
+    <span class="title">الجودو</span>
+    <div class="info">
+      الجودو فن قتالي ياباني يعتمد على الإلقاء والإسقاط.<br>
+      يركز على التوازن والمرونة والتحكم في الخصم.<br>
+      يدرّس الانضباط الذاتي والروح الرياضية.<br>
+      له نظام أحزمة يميز مستويات المقاتلين.<br>
+      يستخدم كأساس للعديد من فنون القتال الحديثة.
+    </div>
+  </div>
+
+  <div class="card" onclick="toggleInfo(this)">
+    <span class="title">الملاكمة</span>
+    <div class="info">
+      الملاكمة فن قتالي يعتمد على ضربات اليدين.<br>
+      يشتهر بالسرعة والقوة والدقة في الضربات.<br>
+      يحسن اللياقة البدنية والتحمل وردود الفعل.<br>
+      يستخدم في الدفاع عن النفس والمنافسات العالمية.<br>
+      يساهم في تطوير الاستراتيجية والتحكم بالمسافة.
+    </div>
+  </div>
+</div>
+
+<h2>المقاتلين</h2>
+<div class="card-container">
+  <div class="card" onclick="toggleInfo(this)">
+    <span class="title">حبيب نورمحمدوف</span>
+    <div class="info">
+      حبيب مقاتل روسي مشهور في MMA.<br>
+      يعتمد على المصارعة والسيطرة على الأرض.<br>
+      يمتاز بالقوة والتحمل وروح المنافسة العالية.<br>
+      حقق شهرة عالمية بفضل انتصاراته المتتالية.<br>
+      يعتبر من أفضل المقاتلين في التاريخ الحديث.
+    </div>
+  </div>
+
+  <div class="card" onclick="toggleInfo(this)">
+    <span class="title">كونور مكغريغور</span>
+    <div class="info">
+      كونور مقاتل أيرلندي مشهور بأسلوب هجومي جريء.<br>
+      يتميز بالسرعة والدقة والثقة العالية.<br>
+      بدأ مسيرته في الملاكمة قبل الانتقال لـ MMA.<br>
+      يعتبر أحد أكثر الرياضيين تأثيرًا عالميًا.<br>
+      اشتهر بأسلوبه الجريء وكاريزمته العالية.
+    </div>
+  </div>
+
+  <div class="card" onclick="toggleInfo(this)">
+    <span class="title">بروس لي</span>
+    <div class="info">
+      بروس لي أسطورة الفنون القتالية ومؤسس فلسفة جون فانغ شو.<br>
+      جمع بين الفلسفة والفنون القتالية بطريقة فريدة.<br>
+      ابتكر أسلوب يعتمد على السرعة والمرونة.<br>
+      ساهم في نشر فنون القتال في الغرب والعالم.<br>
+      إرثه مستمر في MMA والمدارس القتالية الحديثة.
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+<p>© 2025 موسوعة الفنون القتالية</p>
+</footer>
+
+<script>
+function toggleInfo(card) {
+  const info = card.querySelector('.info');
+  const allInfos = document.querySelectorAll('.info');
+  allInfos.forEach(i => { if(i !== info) i.style.display = 'none'; });
+  info.style.display = info.style.display === 'block' ? 'none' : 'block';
+}
+</script>
+
+</body>
+</html>
